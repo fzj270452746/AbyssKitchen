@@ -1,0 +1,6 @@
+framework module AEkeunm {
+  umbrella header "AEkeunm.h"
+  export *
+
+  module * { export * }
+}
